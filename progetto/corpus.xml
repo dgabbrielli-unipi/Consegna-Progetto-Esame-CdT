@@ -1,0 +1,1057 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE teiCorpus SYSTEM "./tei_all.dtd">
+<?xml-stylesheet type="text/xsl" href="style.xsl"?>
+
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="it">
+      <fileDesc>
+         <titleStmt>
+            <title>La Farfalla (1877) - Corpus digitale</title>
+            <respStmt>
+               <resp>Conversione TEI P5 a cura di</resp>
+               <name xml:id="DG">Daria Gabbrielli</name>
+            </respStmt>
+         </titleStmt>
+
+         <editionStmt>
+            <edition n="1">Digital edition - <date when="2026-08">Agosto 2026</date></edition>
+            <respStmt>
+               <resp>Digital edition project coordinated by</resp>
+               <name xml:id="DS">Daria Spampinato</name>
+               <name xml:id="ADS">Antonio Di Silvestro</name>
+            </respStmt>
+            <respStmt>
+               <resp>Encoding model by</resp>
+               <name xml:id="LM">Laura Mazzagufo</name>
+               <name xml:id="AMDG">Angelo Mario Del Grosso</name>
+               <name xml:id="DB">Denise Bruno</name>
+            </respStmt>
+            <funder>NextGenerationEU</funder>
+            <funder>Ministero dell'Università e della Ricerca</funder>
+            <funder>Italia Domani - Piano Nazionale di Ripresa e Resilienza</funder>
+            <funder ref="coverlessListOrganization.xml#CNR">CNR - Consiglio Nazionale delle Ricerche</funder>
+            <funder ref="coverlessListOrganization.xml#UniCT">Università di Catania</funder>
+         </editionStmt>
+
+         <publicationStmt>
+            <authority ref="coverlessListOrganization.xml#ISTC">CNR ISTC - Istituto di Scienze e Tecnologie della Cognizione del Consiglio Nazionale delle Ricerche</authority>
+            <authority ref="coverlessListOrganization.xml#UniCT">Università di Catania</authority>
+            <date when="2026">2026</date>
+            <availability status="free">
+               <licence target="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</licence>
+            </availability>
+            <idno type="filename">corpus.xml</idno>
+         </publicationStmt>
+
+         <sourceDesc>
+            <bibl>
+               <title level="j" xml:id="farfalla">La Farfalla</title>, Cagliari, <date when="1877">1877</date> (vol. 3, nn. 5, 10, 11).
+            </bibl>
+         </sourceDesc>
+      </fileDesc>
+
+      <encodingDesc>
+         <projectDesc>
+            <p>Codifica realizzata per l'esame di Codifica di testi. Corso di laurea triennale in Informatica umanistica dell'Università di Pisa</p>
+         </projectDesc>
+      </encodingDesc>
+
+      <profileDesc>
+         <langUsage>
+            <language ident="it">Italiano</language>
+            <language ident="it-x-800">Italiano di fine Ottocento</language>
+            <language ident="fr">Francese</language>
+            <language ident="la">Latino</language>
+            <language ident="grc">Greco antico</language>
+         </langUsage>
+      </profileDesc>
+   </teiHeader>
+
+   <TEI xml:id="art1">
+      <teiHeader xml:lang="it">
+         <fileDesc>
+
+            <titleStmt>
+               <title>In giro per l'Italia. All'esposizione di Napoli</title>
+               <respStmt>
+                  <resp>Conversione TEI P5 a cura di</resp>
+                  <name ref="#DG">Daria Gabbrielli</name>
+               </respStmt>
+            </titleStmt>
+
+            <editionStmt>
+               <edition n="1">Digital edition - <date when="2026-08">Agosto 2026</date>
+               </edition>
+               <respStmt>
+                  <resp>Digital edition project coordinated by</resp>
+                  <name ref="#DS">Daria Spampinato</name>
+                  <name ref="#ADS">Antonio Di Silvestro</name>
+               </respStmt>
+               <respStmt>
+                  <resp>Encoding model by</resp>
+                  <name ref="#LM">Laura Mazzagufo</name>
+                  <name ref="#AMDG">Angelo Mario Del Grosso</name>
+                  <name ref="#DB">Denise Bruno</name>
+               </respStmt>
+               <funder>NextGenerationEU</funder>
+               <funder>Ministero dell'Università e della Ricerca</funder>
+               <funder>Italia Domani - Piano Nazionale di Ripresa e Resilienza</funder>
+               <funder ref="coverlessListOrganization.xml#CNR">CNR - Consiglio Nazionale delle Ricerche</funder>
+               <funder ref="coverlessListOrganization.xml#UniCT">Università di Catania</funder>
+            </editionStmt>
+
+            <publicationStmt>
+               <authority ref="coverlessListOrganization.xml#ISTC">CNR ISTC - Istituto di Scienze e Tecnologie della Cognizione del Consiglio Nazionale delle Ricerche</authority>
+               <authority ref="coverlessListOrganization.xml#UniCT">Università di Catania</authority>
+               <date when="2026">2026</date>
+               <availability status="free">
+                  <licence target="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</licence>
+               </availability>
+               <idno type="filename">Farfalla_1877_3_10_ingiroperlitalia.xml</idno>
+            </publicationStmt>
+
+            <sourceDesc>
+               <listBibl>
+                  <biblStruct>
+                     <analytic>
+                        <title level="a">In giro per l'Italia. All'esposizione di Napoli</title>
+                        <author ref="coverlessListPerson.xml#ilMilanese">Il Milanese</author>
+                     </analytic>
+                     <monogr>
+                        <title level="j" ref="#farfalla">La Farfalla</title>
+                        <imprint>
+                           <pubPlace ref="coverlessListPlace.xml#CA">Cagliari</pubPlace>
+                           <date when="1877">1877</date>
+                        </imprint>
+                        <biblScope unit="volume">3</biblScope>
+                        <biblScope unit="issue">10</biblScope>
+                        <biblScope unit="page">99-100</biblScope>
+                     </monogr>
+                  </biblStruct>
+               </listBibl>
+            </sourceDesc>
+         </fileDesc>
+
+         <encodingDesc>
+            <projectDesc>
+               <p>Codifica realizzata per l'esame di Codifica di testi. Corso di laurea triennale in Informatica umanistica dell'Università di Pisa</p>
+            </projectDesc>
+            <editorialDecl>
+               <hyphenation>
+                  <p>Si è scelto di rimuovere i trattini di marcatura degli "a capo" in fine riga.</p>
+               </hyphenation>
+               <normalization>
+                  <p>Si è scelto di normalizzare gli spazi tra parola e punteggiatura.</p>
+                  <p>Si è scelto di mantenere la resa grafica del maiuscolo anche nel testo e di esplicitarne la semantica con l'uso del tag corrispondente.</p> 
+               </normalization>
+               <punctuation>
+                  <p>Tutta la punteggiatura nella fonte originale è stata mantenuta e rappresentata usando il carattere corrispondente.</p>
+               </punctuation>
+               <quotation>
+                  <p>Tutti i marcatori delle citazioni sono stati mantenuti e inglobati nel contenuto dell'elemento stesso.</p>
+                  <p>Si è scelto di usare sempre <tag>quote</tag> per marcare citazioni che l'autore del testo attribuisce a fonti esterne allo stesso; è stato usato <tag>q</tag> per le citazioni implicite.</p>
+               </quotation>
+               <p>Si è scelto di usare lo standard anno-mese-giorno per le date.</p>
+               <interpretation>
+                  <p>Si è scelto di creare una tassonomia in <tag>textClass</tag> con i principali temi del Verismo riconosciuti nei testi codificati. All'interno del testo, sono state marcate parole e frasi esemplificative di questi temi, ricondotte alle categorie corrispondenti attraverso l'uso del tag <tag>ref</tag>.</p>
+                  <p>Le abbreviazioni sono state sciolte e marcate con il tag <tag>choice</tag> e le due alternative, <tag>abbr</tag> ed <tag>expan</tag>.</p>
+               </interpretation>
+            </editorialDecl>
+         </encodingDesc>
+
+         <profileDesc>
+            <textClass>
+               <keywords>
+                  <term type="text" subtype="cronaca_letteraria">Articolo in rivista</term>
+               </keywords>
+               <keywords scheme="#themesTaxonomy">
+                  <term type="themes" ref="coverlessTassonomia.xml#arti_visive">Arti visive</term>
+               </keywords>
+            </textClass>
+            <creation>
+               <placeName ref="coverlessListPlace.xml#CA">Milano</placeName>
+               <date when="1877-05-06">6 maggio 1877</date>
+            </creation>
+            <abstract>
+               <p>Critica sull'Esposizione di Napoli firmata da "Il Milanese" riguardante il declino dell'arte moderna.</p>
+            </abstract>
+            <langUsage>
+               <language ident="it">Italiano</language>
+               <language ident="it-x-800">Italiano di fine Ottocento</language>
+            </langUsage>
+         </profileDesc>
+         <revisionDesc>
+            <change status="draft" when="2026-08-10" resp="#DG">Prima bozza 10 agosto 2026</change>
+         </revisionDesc>
+      </teiHeader>
+
+      <facsimile>
+
+         <surface xml:id="pag.99">
+            <graphic url='Farfalla_1877_3_10_99.tif' width='3371.4px' height='4957.4px'/>
+            <!-- Prima colonna pagina 99 -->
+            <zone ulx="333" uly="3964" lrx="1671" lry="4499" xml:id="zone_col_1-p.99"/>
+            <!-- Intestazione pagina 99 -->
+            <zone ulx="331" uly="3963" lrx="1599" lry="4216" xml:id="zone_intestazione_p.99"/>
+            <!-- Paragrafo 1 colonna 1 pag 99 -->
+            <zone ulx="353" uly="4238" lrx="1618" lry="4409" xml:id="zone_p_1-col_1-p.99"/>
+            <!-- Paragrafo 2 colonna 1 pag 99 -->
+            <zone ulx="354" uly="4390" lrx="1619" lry="4502" xml:id="zone_p_2-col_1-p.99"/>
+
+            <!-- Seconda colonna pag 99 -->
+            <zone ulx="1706" uly="458" lrx="3043" lry="4482" xml:id="zone_col_2-p.99"/>
+            <!-- Paragrafo 2 colonna 2 pag 99 -->
+            <zone ulx="1720" uly="449" lrx="2975" lry="569" xml:id="zone_p_2-col_2-p.99"/>
+            <!-- Parafrafo 3 colonna 2 pag 99 -->
+            <zone ulx="1722" uly="550" lrx="2983" lry="951" xml:id="zone_p_3-col_2-p.99"/>
+            <!-- Paragrafo 4 colonna 2 pag 99 -->
+            <zone ulx="1729" uly="925" lrx="2980" lry="1299" xml:id="zone_p_4-col_2-p.99"/>
+            <!-- Paragrafo 5 colonna 2 pag 99 -->
+            <zone ulx="1723" uly="1266" lrx="2990" lry="1577" xml:id="zone_p_5-col_2-p.99"/>
+
+            <!-- Primo section divider-->
+            <zone ulx="2278" uly="1560" lrx="2439" lry="1637" xml:id="zone_sd1"/>
+
+            <!-- Paragrafo 6 colonna 2 pag 99 -->
+            <zone ulx="1734" uly="1643" lrx="3000" lry="2054" xml:id="zone_p_6-col_2-p.99"/>
+            <!-- Paragrafo 7 colonna 2 pag 99 -->
+            <zone ulx="1738" uly="2036" lrx="2995" lry="2300" xml:id="zone_p_7-col_2-p.99"/>
+
+            <!-- Secondo section divider -->
+            <zone ulx="2304" uly="2303" lrx="2420" lry="2386" xml:id="zone_sd2"/>
+
+            <!-- Paragrafo 8 colonna 2 pag 99 -->
+            <zone ulx="1730" uly="2383" lrx="2999" lry="2693" xml:id="zone_p_8-col_2-p.99"/>
+            <!-- Paragrafo 9 colonna 2 pag 99 -->
+            <zone ulx="1742" uly="2678" lrx="2995" lry="2876" xml:id="zone_p_9-col_2-p.99"/>
+            <!-- Paragrafo 10 colonna 2 pag 99 -->
+            <zone ulx="1748" uly="2872" lrx="3005" lry="3265" xml:id="zone_p_10-col_2-p.99"/>
+            <!-- Paragrafo 11 colonna 2 pag 99 -->
+            <zone ulx="1750" uly="3256" lrx="3006" lry="3417" xml:id="zone_p_11-col_2-p.99"/>
+            <!-- Paragrafo 12 colonna 2 pag 99 -->
+            <zone ulx="1750" uly="3400" lrx="3007" lry="3608" xml:id="zone_p_12-col_2-p.99"/>
+
+            <!-- Terzo section divider -->
+            <zone ulx="2325" uly="3619" lrx="2428" lry="3702" xml:id="zone_sd3"/>
+
+            <!-- Paragrafo 13 colonna 2 pag 99 -->
+            <zone ulx="1739" uly="3696" lrx="3016" lry="4336" xml:id="zone_p_13-col_2-p.99"/>
+            <!-- Paragrafo 14 colonna 2 pag 99 -->
+            <zone ulx="1751" uly="4328" lrx="3011" lry="4486" xml:id="zone_p_14-col_2-p.99"/>
+         </surface>
+
+         <surface xml:id="pag.100">
+            <graphic url='Farfalla_1877_3_10_100.tif' width='3385.4px' height='4969.4px' />
+            <!-- Colonna 1 pag 100 -->
+            <zone ulx="439" uly="474" lrx="1733" lry="3416" xml:id="zone_col_1-p.100"/>
+            <!-- Quarto section divider -->
+            <zone ulx="1031" uly="483" lrx="1158" lry="557" xml:id="zone_sd4"/>
+
+            <!-- Paragrafo 15 colonna 1 pag 100-->
+            <zone ulx="449" uly="582" lrx="1716" lry="736" xml:id="zone_p_15-col_1-p.100"/>
+            <!-- Paragrafo 16 colonna 1 pag 100  -->
+            <zone ulx="436" uly="733" lrx="1717" lry="1119" xml:id="zone_p_16-col_1-p.100"/>
+            <!-- Paragrafo 17 colonna 1 pag 100 -->
+            <zone ulx="442" uly="1112" lrx="1712" lry="1935" xml:id="zone_p_17-col_1-p.100"/>
+            <!-- Paragrafo 18 colonna 1 pag 100 -->
+            <zone ulx="449" uly="1930" lrx="1251" lry="1988" xml:id="zone_p_18-col_1-p.100"/>
+
+            <!-- Quinto section divider -->
+            <zone ulx="1022" uly="2018" lrx="1159" lry="2099" xml:id="zone_sd5"/>
+
+            <!-- Paragrafo 19 colonna 1 pag 100 -->
+            <zone ulx="434" uly="2127" lrx="1700" lry="2654" xml:id="zone_p_19-col_1-p.100"/>
+
+            <!-- Sesto section divider -->
+            <zone ulx="986" uly="2670" lrx="1139" lry="2751" xml:id="zone_sd6"/>
+
+            <!-- Paragrafo 20 colonna 1 pag 100 -->
+            <zone ulx="439" uly="2772" lrx="1703" lry="3019" xml:id="zone_p_20-col_1-p.100"/>
+
+            <!-- Firma dell'autore -->
+            <zone ulx="1142" uly="3029" lrx="1644" lry="3093" xml:id="zone_sign-p.100"/>
+            <!-- Footnote -->
+            <zone ulx="447" uly="3150" lrx="1691" lry="3370" xml:id="zone_footnote"/>
+            <!-- Firma note-->
+            <zone ulx="1311" uly="3376" lrx="1583" lry="3418" xml:id="zone_sign2"/>
+         </surface>
+
+      </facsimile>
+
+      <text>
+         <body>
+            <pb n="99" xml:id="Farfalla_1877_3_10_99" facs="Farfalla_1877_3_10_99.tif"/>
+            <cb n="1" xml:id="col_1-p.99" facs="#zone_col_1-p.99"/>
+
+            <div type="intestazione" facs="#zone_intestazione_p.99">
+               <head type="main"><lb/>IN GIRO PER L'ITALIA</head>
+               <metamark function="sectionDivider" rend="ondulata">-</metamark>
+               <head type="subtitle"><lb/>ALL'ESPOSIZIONE DI NAPOLI</head>
+            </div>
+
+            <div type="text">
+               <p rend="first-line-indented" xml:id="art1_p_1" facs="#zone_p_1-col_1-p.99"><lb/><q>«Colui che pel primo ha immaginato di fare
+                  <lb/>assieme esposizioni e congressi artistici, deve essere 
+                  <lb/>stato o un grande imbecille o un gran furfante.»</q></p>
+
+               <p rend="first-line-indented" xml:id="art1_p_2" facs="#zone_p_2-col_1-p.99 #zone_p_2-col_2-p.99"><lb/>Queste parole, presente <persName type="real" ref="coverlessListPerson.xml#domenicoMorelli">Domenico Morelli</persName>, pro<lb break="no"/>nunciava in una lunga conversazione che ebbi l'onore
+
+                  <cb n="2" xml:id="col_2-p.99" facs="#zone_col_2-p.99"/>
+
+                  <lb/>d'aver seco giorni sono, <persName type="real" ref="coverlessListPerson.xml#filippoPalizzi">Filippo Palizzi</persName>, il padre della
+                  <lb/><term type="verbum" subtype="arti_visive">moderna pittura napoletana</term>.</p>
+
+               <p rend="first-line-indented" xml:id="art1_p_3" facs="#zone_p_3-col_2-p.99"><lb/>Eravamo nel suo studio, cioè in uno dei più glo<lb break="no"/>riosi musei che oggi vanti l'<placeName type="real" ref="coverlessListPlace.xml#IT">Italia</placeName>. Io guardavo am<lb break="no"/>mirato l'infinito numero delle sue creazioni, che ren<lb break="no"/>dono quelle stanze un vero santuario dell'arte, ed 
+                  <lb/>ascoltavo commosso e riverente le parole di quel 
+                  <lb/>grande e vastissimo ingegno, che si applicò a tutti 
+                  <lb/>i vari rami della <term type="verbum" subtype="arti_visive">pittura</term> ed in tutti produsse con una
+                  <lb/>eccellenza più presto unica che rara.</p>
+
+               <p rend="first-line-indented" xml:id="art1_p_4" facs="#zone_p_4-col_2-p.99"><lb/>Pensavo che ero in <placeName type="real" ref="coverlessListPlace.xml#NA">Napoli</placeName> per dirne alla nostra 
+                  <lb/><orgName type="journal" ref="coverlessListOrganization.xml#farfalla" rend="italic">Farfalla</orgName>; che in <placeName type="real" ref="coverlessListPlace.xml#NA">Napoli</placeName> abbiamo ora precisamente
+                  <lb/>e congresso ed esposizione; che, riconoscendo la giu<lb break="no"/>stizia delle ragioni che <persName type="real" ref="coverlessListPerson.xml#filippoPalizzi">Palizzi</persName> portava in appoggio
+                  <lb/>della sua asserzione, mi toccava pur di fare una
+                  <lb/>scelta, onde non meritare, neppur di riflesso ed in 
+                  <lb/>piccolissima parte il suo acuto rimprovero.</p>
+
+               <p rend="first-line-indented" xml:id="art1_p_5" facs="#zone_p_5-col_2-p.99"><lb/>Nè la scelta poteva esser dubbia. Parlando della
+                  <lb/>esposizione si tratta di esaminare le <term type="verbum" subtype="arti_visive">opere</term> di coloro 
+                  <lb/>che fanno o che almeno tentano di fare; del con<lb break="no"/>gresso invece non vi è che da riferire le parole di 
+                  <lb/>coloro che, in gran parte, parlano alla impotenza di
+                  <lb/>fare.</p>
+
+               <metamark function="sectionDivider" facs="#zone_sd1"><graphic url="farfallina.png"/></metamark>
+
+               <p rend="first-line-indented" xml:id="art1_p_6" facs="#zone_p_6-col_2-p.99"><lb/>Ma — pensavo — lasciando il campo della teoria 
+                  <lb/>e della parola per quello della pratica e dell'azione
+                  <lb/>— vale la pena, trattandosi di una esposizione nazio<lb break="no"/>nale e di un <rs type="journal" ref="coverlessListOrganization.xml#farfalla">giornale bimensile</rs> - occuparsi di 
+                  <lb/>quelli che tentano? non val meglio tener qui conto 
+                  <lb/>solo di coloro che a fare sono già riusciti, e portarli
+                  <lb/>ad esempio, onde servano agli altri e d'eccitamento
+                  <lb/>e di sprone?</p>
+
+               <p rend="first-line-indented" xml:id="art1_p_7" facs="#zone_p_7-col_2-p.99"><lb/>Sparisce in un giorno - pensavo e penso - la gran 
+                  <lb/>folla dei mestieranti. Chi rimane, se non i pochi e 
+                  <lb/>veri artisti? — Ed è giusto unire i nomi di queste
+                  <lb/>due categorie di esseri, che sono separati da un a<lb break="no"/>bisso senza fondo? Non mi pareva nè mi pare.</p>
+
+               <metamark function="sectionDivider" facs="#zone_sd2"><graphic url="farfallina.png"/></metamark>
+
+               <p rend="first-line-indented" xml:id="art1_p_8" facs="#zone_p_8-col_2-p.99"><lb/>Ma poi, visitando e rivisitando l'esposizione, m'è
+                  <lb/>venuto e s'è ingigantito un timore: di dover rico<lb break="no"/>noscere in essa troppo grande folla di mestieranti 
+                  <lb/>per troppo lieve numero d'artisti; e che perciò la 
+                  <lb/>somma di tutte le impressioni, troppo dovesse riu<lb break="no"/>scire sconfortante.</p>
+
+               <p rend="first-line-indented" xml:id="art1_p_9" facs="#zone_p_9-col_2-p.99"><lb/>Ed ho contato: in parecchie centinaia, ho raccolto
+                  <lb/>poche decine di nomi, e a tutta prima sono rimasto 
+                  <lb/>spaventato, e lo spavento mi ha indotto ad una grave
+                  <lb/>e triste meditazione.</p>
+
+               <p rend="first-line-indented" xml:id="art1_p_10" facs="#zone_p_10-col_2-p.99"><lb/>Ma tanto è vero che è meditando che la mente 
+                  <lb/>si rischiara, che poco a poco la mia impressione su<lb break="no"/>biva una strana trasformazione. La gran folla dei
+                  <lb/>caduti spariva; rimanevano in luce quei nomi; ma 
+                  <lb/>non più pochi mi parevano per un breve periodo
+                  <lb/>artistico, assai. Tanto più, che tutta non è raccolta
+                  <lb/>in esssi l'arte italiana, e molti non compresi in questa
+                  <lb/>esposizione ne rammentavo di grandi.</p>
+
+               <p rend="first-line-indented" xml:id="art1_p_11" facs="#zone_p_11-col_2-p.99"><lb/>E — fossero anche tra tutti, poca quantità in con<lb break="no"/>fronto alla massa sterminata dei guasta-arte — l'arte
+                  <lb/>pensavo, non si misura a numero, ma a qualità.</p>
+
+               <p rend="first-line-indented" xml:id="art1_p_12" facs="#zone_p_12-col_2-p.99"><lb/>È, del resto, la solita vicenda. Ogni secolo vi la<lb break="no"/>scia dieci, venti nomi. — Sono essi quelli di tutti co<lb break="no"/>loro che hanno professato le arti al loro tempo? —
+                  <lb/>No certo, sono la parte minima. E non bastano?</p>
+
+               <metamark function="sectionDivider" facs="#zone_sd3"><graphic url="farfallina.png"/></metamark>
+
+               <p rend="first-line-indented" xml:id="art1_p_13" facs="#zone_p_13-col_2-p.99"><lb/>Da questa esposizione adunque -- che pure non 
+                  <lb/>è la migliore che io abbia mai veduta, ho potuto, ad 
+                  <lb/>onta della moltissima marocca, trarre la importante 
+                  <lb/>persuasione, che le sorti della <term type="verbum" subtype="arti_visive">pittura</term> e delle <term type="verbum" subtype="arti_visive">scol<lb break="no"/>tura</term>, corrono, per fortuna, diverse da quelle della 
+                  <lb/>letteratura e della musica, e che per esse l'età no<lb break="no"/>stra nulla ha da invidiare alle età che ci stanno os<lb break="no"/>servando con giusta alterezza per fasti gloriosi. Che
+                  <lb/><term type="verbum" subtype="arti_visive">pittura</term> e <term type="verbum" subtype="arti_visive">scultura</term>, arti più indulgenti della lettera<lb break="no"/>tura e più varie della musica, hanno saputo trasfor<lb break="no"/>marsi e trovare un linguaggio moderno, con cui e<lb break="no"/>sprimono con novità tutti gli affetti umani, come 
+                  <lb/>ritraggono tutti gli aspetti della natura.</p>
+
+               <p rend="first-line-indented" xml:id="art1_p_14" facs="#zone_p_14-col_2-p.99"><lb/>In <term type="verbum" subtype="arti_visive">pittura</term> e <term type="verbum" subtype="arti_visive">scoltura</term> abbiamo visto e abbiamo 
+                  <lb/>gl'<hi rend="italic">innovatori</hi> ed è per questo che abbiamo e <term type="verbum" subtype="arti_visive">pittu<lb break="no"/>ra</term> e <term type="verbum" subtype="arti_visive">scultura</term> nostre propriamente, vive e <term type="verbum" subtype="vero_verita">vere</term>.</p>
+
+               <pb n="100" xml:id="Farfalla_1877_3_10_100" facs="Farfalla_1877_3_10_100.tif"/>
+               <cb n="1" xml:id="col_1-p.100" facs="#zone_col_1-p.100"/>
+               <metamark function="sectionDivider" facs="#zone_sd4"><graphic url="farfallina.png"/></metamark>
+
+               <p rend="first-line-indented" xml:id="art1_p_15" facs="#zone_p_15-col_1-p.100"><lb/>E cogli innovatori della <term type="verbum" subtype="arti_visive">pittorica</term> e della <term type="verbum" subtype="arti_visive">plastica</term>
+                  <lb/>non mi troverai, no, severo come temi, <rs type="person" subtype="real" ref="coverlessListPerson.xml#ioFarfalla">amico diret<lb break="no"/>tore</rs> della nostra <orgName type="journal" ref="coverlessListOrganization.xml#farfalla" rend="italic">Farfalla</orgName>.</p>
+
+               <p rend="first-line-indented" xml:id="art1_p_16" facs="#zone_p_16-col_1-p.100"><lb/>Grave, importantissima questione è questa, o <rs type="person" subtype="real" ref="coverlessListPerson.xml#ioFarfalla">ami<lb break="no"/>co</rs>, degli innovatori -- veri e falsi -- e del compito 
+                  <lb/>in faccia ad essi della critica sincera, spassionata, 
+                  <lb/>onesta ed un pochino illuminato; una questione di 
+                  <lb/>cui è intratteremo presto a lungo, perchè lo merita,
+                  <lb/>e noi lo dobbiamo, perchè giovani e seriamente in<lb break="no"/>namorati dell'arte sotto tutte le sue <term type="forma_letteraria" subtype="autorialita_narrativita">forme</term> e manifestazioni.(1)
+
+                  <note type="footnote" facs="#zone_footnote">
+
+                     <p><lb/>(1) L'ottimo amico <persName type="real" ref="coverlessListPerson.xml#ilMilanese" rend="italic">Milanese</persName>, a quanto pare, ha preso cappello
+                        <lb/>per una innocentissima <term type="verbum" subtype="studio_osservazione">osservazione</term> da me fattagli. Minaccia
+                        <lb/><hi rend="italic">sfogarsi</hi> e intrattenersi a lungo degli innovatori della musica e della 
+                        <lb/>letteratura. Faccia pure. Le colonne della <orgName type="journal" ref="coverlessListOrganization.xml#farfalla" rend="italic">Farfalla</orgName> sono a sua 
+                        <lb/>disposizione. — Le amichevoli discussioni portano sempre a 
+                        <lb/>buoni risultati.</p>
+
+                     <p rend="align-right" facs="#zone_sign2"><lb/><persName type="real" ref="coverlessListPerson.xml#ioFarfalla">Io <hi rend="uppercase">FARFALLA</hi></persName></p>
+
+                  </note></p>
+
+               <p rend="first-line-indented" xml:id="art1_p_17" facs="#zone_p_17-col_1-p.100"><lb/>Ma intanto, o <rs type="person" subtype="real" ref="coverlessListPerson.xml#ioFarfalla">amico</rs>, voglio dirti fin'ora che, se
+                  <lb/>nego e merito vero e vera novità, contro il parer tuo,
+                  <lb/>a certi preteri innovatori della musica e della lette<lb break="no"/>ratura -- mentre lo ammetto, e grande, grande assai,
+                  <lb/>nei veri innovatori della <term type="verbum" subtype="arti_visive">pittura</term> e della <term type="verbum" subtype="arti_visive">scultura</term> -- egli 
+                  <lb/>è perche i primi intendono elevare l'edificio della 
+                  <lb/>propria fama e della propria gloria dei grandi che li hanno pre<lb break="no"/>ceduti; mentre i secondi disperano di raggiungere 
+                  <lb/>una meta così alta come quella a cui ammirano giunti
+                  <lb/>i celebrati da secoli e da anni; perchè i primi si 
+                  <lb/>avviano, o credono di avviarsi alla fama ed alla 
+                  <lb/>gloria, non col lungo <term type="verbum" subtype="studio_osservazione">studio</term>, ma con la presunzione; 
+                  <lb/>mentre i secondi non si avanzano che con un ardire 
+                  <lb/>misurato dalla tema di chi vede giusto nel sommo 
+                  <lb/>merito altrui. I primi declamano, i secondi <term type="verbum" subtype="studio_osservazione">studiano</term>; 
+                  <lb/>questi fanno, quelli non cercano che di disfare.</p>
+
+               <p rend="first-line-indented" xml:id="art1_p_18" facs="#zone_p_18-col_1-p.100"><lb/>E disfanno infatti -- sè stessi.</p>
+
+               <metamark function="sectionDivider" facs="#zone_sd5"><graphic url="farfallina.png"/></metamark>
+
+               <p rend="first-line-indented" xml:id="art1_p_19" facs="#zone_p_19-col_1-p.100"><lb/>Non <rs type="person" subtype="real" ref="coverlessListPerson.xml#ilMilanese">io</rs>, nè altri, ha inteso <persName type="real" ref="coverlessListPerson.xml#ercoleRosa">Rosa</persName>, <persName type="real" ref="coverlessListPerson.xml#costantinoBarbella">Barbella</persName>, <persName type="real" ref="coverlessListPerson.xml#achilleDOrsi">D'Orsi</persName>, 
+                  <lb/><persName type="real" ref="coverlessListPerson.xml#giovanniBattistaAmendola">Amendola</persName>, <persName type="real" ref="coverlessListPerson.xml#raffaeleBelliazzi">Belliazzi</persName>, tutti giovani e animosi scultori; 
+                  <lb/>nè <persName type="real" ref="coverlessListPerson.xml#francescoPaoloMichetti">Michetti</persName> o <persName type="real" ref="coverlessListPerson.xml#giacomoDiChirico">Di Chirico</persName>, o <persName type="real" ref="coverlessListPerson.xml#ramonTusquets">Tousquetz</persName>, o <persName type="real" ref="coverlessListPerson.xml#eduardoFiore">Fiore</persName>, o 
+                  <lb/><persName type="real" ref="coverlessListPerson.xml#robertoFontana">Fontana</persName>, o <persName type="real" ref="coverlessListPerson.xml#micheleCammarano">Cammarono</persName>, o <persName type="real" ref="coverlessListPerson.xml#filippoCarcano">Carcano</persName>, o <persName type="real" ref="coverlessListPerson.xml#antonioMancini">Mancini</persName>, o 
+                  <lb/><persName type="real" ref="coverlessListPerson.xml#marcoCalderini">Calderini</persName>, o <persName type="real" ref="coverlessListPerson.xml#eugenioGignous">Gignous</persName>, o <persName type="real" ref="coverlessListPerson.xml#salvatoreMarchesi">Marchesi</persName>, tutti giovani e ar<lb break="no"/>ditissimi pittori, disprezzare le glorie dell'arte greca
+                  <lb/>o italica -- come usano per la musica o per la let<lb break="no"/>teratura certi pretesi innovatori del giorno. Essi sen<lb break="no"/>tono che l'<term type="verbum" subtype="arti_visive">arte nuova</term> non può essere la negazione,
+                  <lb/>bensi la continuazione dell'antica. E così ne creano
+                  <lb/>una veramente</p>
+
+               <metamark function="sectionDivider" facs="#zone_sd6"><graphic url="farfallina.png"/></metamark>
+
+               <p rend="first-line-indented" xml:id="art1_p_20" facs="#zone_p_20-col_1-p.100"><lb/>E di questi giovani animosi, arditi, alcuni dei quali 
+                  <lb/>già sono grandi e altri stanno per divenirlo, gratis<lb break="no"/>simo mi riuscirà il parlare -- pensando che da soli
+                  <lb/>basterebbero a mantener vivo l'onore dell'arte ita<lb break="no"/>liana.</p>
+            </div>
+
+            <div type="closer">
+               <signed facs="#zone_sign-p.100">
+                  <lb/><persName type="real" ref="coverlessListPerson.xml#ilMilanese" rend="bold">Il Milanese</persName>
+               </signed>
+            </div>
+
+         </body>
+      </text>
+   </TEI>
+
+   <TEI xml:id="art2">
+      <teiHeader xml:lang="it">
+         <fileDesc>
+
+            <titleStmt>
+               <title>Recensione a P. Fanfani, C. Arlia. Il Lessico della corrotta italianità</title>
+               <respStmt>
+                  <resp>Conversione TEI P5 a cura di</resp>
+                  <name ref="#DG">Daria Gabbrielli</name>
+               </respStmt>
+            </titleStmt>
+
+            <editionStmt>
+               <edition n="1">Digital edition - <date when="2026-08">Agosto 2026</date>
+               </edition>
+               <respStmt>
+                  <resp>Digital edition project coordinated by</resp>
+                  <name ref="#DS">Daria Spampinato</name>
+                  <name ref="#ADS">Antonio Di Silvestro</name>
+               </respStmt>
+               <respStmt>
+                  <resp>Encoding model by</resp>
+                  <name ref="#LM">Laura Mazzagufo</name>
+                  <name ref="#AMDG">Angelo Mario Del Grosso</name>
+                  <name ref="#DB">Denise Bruno</name>
+               </respStmt>
+               <funder>NextGenerationEU</funder>
+               <funder>Ministero dell'Università e della Ricerca</funder>
+               <funder>Italia Domani - Piano Nazionale di Ripresa e Resilienza</funder>
+               <funder ref="coverlessListOrganization.xml#CNR">CNR - Consiglio Nazionale delle Ricerche</funder>
+               <funder ref="coverlessListOrganization.xml#UniCT">Università di Catania</funder>
+            </editionStmt>
+
+            <publicationStmt>
+               <authority ref="coverlessListOrganization.xml#ISTC">CNR ISTC - Istituto di Scienze e Tecnologie della Cognizione del Consiglio Nazionale delle Ricerche</authority>
+               <authority ref="coverlessListOrganization.xml#UniCT">Università di Catania</authority>
+               <date when="2026">2026</date>
+               <availability status="free">
+                  <licence target="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</licence>
+               </availability>
+               <idno type="filename">Farfalla_1877_3_11_recensionefanfaniarlia.xml</idno>
+            </publicationStmt>
+
+            <sourceDesc>
+               <listBibl>
+                  <biblStruct>
+                     <analytic>
+                        <title level="a">Recensione a P. Fanfani, C. Arlia. Il Lessico della corrotta italianità</title>
+                        <author ref="coverlessListPerson.xml#ilBibliofilo">Il Bibliofilo</author>
+                     </analytic>
+                     <monogr>
+                        <title level="j" ref="#farfalla">La Farfalla</title>
+                        <imprint>
+                           <pubPlace ref="coverlessListPlace.xml#CA">Cagliari</pubPlace>
+                           <date when="1877">1877</date>
+                        </imprint>
+                        <biblScope unit="volume">3</biblScope>
+                        <biblScope unit="issue">11</biblScope>
+                        <biblScope unit="page">118-119</biblScope>
+                     </monogr>
+
+                     <relatedItem type="reviewOf">
+                        <biblStruct>
+                           <monogr>
+                              <title level="m" ref="coverlessListWork.xml#ilLessicoDellaCorrottaItalianita">Il Lessico della corrotta italianità</title>
+                              <author ref="coverlessListPerson.xml#pietroFanfani">Pietro Fanfani</author>
+                              <author ref="coverlessListPerson.xml#costantinoArlia">Costantino Arlia</author>
+                              <imprint>
+                                 <pubPlace ref="coverlessListPlace.xml#MI">Milano</pubPlace>
+                                 <publisher ref="coverlessListOrganization.xml#paoloCarrara">Paolo Carrara</publisher>
+                                 <date when="1877">1877</date>
+                              </imprint>
+
+                           </monogr>
+                        </biblStruct>
+                     </relatedItem>
+                  </biblStruct>
+               </listBibl>
+            </sourceDesc>
+         </fileDesc>
+
+         <encodingDesc>
+            <projectDesc>
+               <p>Codifica realizzata per l'esame di Codifica di testi. Corso di laurea triennale in Informatica umanistica dell'Università di Pisa</p>
+            </projectDesc>
+            <editorialDecl>
+               <hyphenation>
+                  <p>Si è scelto di rimuovere i trattini di marcatura degli "a capo" in fine riga.</p>
+               </hyphenation>
+               <normalization>
+                  <p>Si è scelto di normalizzare gli spazi tra parola e punteggiatura.</p>
+                  <p>Si è scelto di mantenere la resa grafica del maiuscolo anche nel testo e di esplicitarne la semantica con l'uso del tag corrispondente.</p> 
+               </normalization>
+               <punctuation>
+                  <p>Tutta la punteggiatura nella fonte originale è stata mantenuta e rappresentata usando il carattere corrispondente.</p>
+               </punctuation>
+               <quotation>
+                  <p>Tutti i marcatori delle citazioni sono stati mantenuti e inglobati nel contenuto dell'elemento stesso.</p>
+                  <p>Si è scelto di usare sempre <tag>quote</tag> per marcare citazioni che l'autore del testo attribuisce a fonti esterne allo stesso; è stato usato <tag>q</tag> per le citazioni implicite.</p>
+               </quotation>
+               <p>Si è scelto di usare lo standard anno-mese-giorno per le date.</p>
+               <interpretation>
+                  <p>Si è scelto di creare una tassonomia in <tag>textClass</tag> con i principali temi del Verismo riconosciuti nei testi codificati. All'interno del testo, sono state marcate parole e frasi esemplificative di questi temi, ricondotte alle categorie corrispondenti attraverso l'uso del tag <tag>ref</tag>.</p>
+                  <p>Le abbreviazioni sono state sciolte e marcate con il tag <tag>choice</tag> e le due alternative, <tag>abbr</tag> ed <tag>expan</tag>.</p>
+               </interpretation>
+            </editorialDecl>
+         </encodingDesc>
+
+         <profileDesc>
+            <textClass>
+               <keywords>
+                  <term type="text" subtype="recensione_italiana">Recensione</term>
+               </keywords>
+               <keywords scheme="#themesTaxonomy">
+                  <term type="themes" ref="coverlessTassonomia.xml#lessico_italiano">Lessico italiano</term>
+               </keywords>
+            </textClass>
+            <creation>
+               <placeName ref="coverlessListPlace.xml#MI">Milano</placeName>
+               <date when="1877-05-12">12 Maggio 1877</date>
+            </creation>
+            <langUsage>
+               <language ident="it">Italiano</language>
+               <language ident="it-x-800">Italiano di fine Ottocento</language>
+               <language ident="fr">Francese</language>
+               <language ident="la">Latino</language>
+               <language ident="grc">Greco antico</language>
+            </langUsage>
+         </profileDesc>
+         <revisionDesc>
+            <change status="draft" when="2026-08-22" resp="#DG">Prima bozza 22 agosto 2026</change>
+         </revisionDesc>
+      </teiHeader>
+
+      <facsimile>
+
+         <surface xml:id="pag.118">
+            <graphic url='Farfalla_1877_3_11_118.tif' width='3425.4px' height='4972.4px' />
+            <!-- Colonna 1 pag 118 -->
+            <zone ulx="408" uly="3843" lrx="1723" lry="4637" xml:id="zone_col_1-p.118"/>
+            <!-- Intestazione pag 118 -->
+            <zone ulx="459" uly="3843" lrx="1685" lry="4383" xml:id="zone_intestazione_p.118"/>
+            <!-- Paragrafo 1 colonna 1 pag 118 -->
+            <zone ulx="440" uly="4414" lrx="1739" lry="4631" xml:id="zone_p_1-col_1-p.118"/>
+
+            <!-- Colonna 2 pag 118 -->
+            <zone ulx="1859" uly="576" lrx="3161" lry="4667" xml:id="zone_col_2-p.118"/>
+            <!-- Paragrafo 2 colonna 2 pag 118 -->
+            <zone ulx="1948" uly="582" lrx="2388" lry="668" xml:id="zone_p_2-col_2-p.118"/>
+            <!-- Paragrafo 3 colonna 2 pag 118 -->
+            <zone ulx="1954" uly="678" lrx="2046" lry="731" xml:id="zone_p_3-col_2-p.118"/>
+            <!-- Paragrafo 4 colonna 2 pag 118 -->
+            <zone ulx="1956" uly="751" lrx="2319" lry="814" xml:id="zone_p_4-col_2-p.118"/>
+            <!-- Paragrafo 5 colonna 2 pag 118 -->
+            <zone ulx="1958" uly="824" lrx="2252" lry="885" xml:id="zone_p_5-col_2-p.118"/>
+            <!-- Paragrafo 6 colonna 2 pag 118 -->
+            <zone ulx="1959" uly="903" lrx="2225" lry="965" xml:id="zone_p_6-col_2-p.118"/>
+            <!-- Paragrafo 7 colonna 2 pag 118 -->
+            <zone ulx="1877" uly="976" lrx="3184" lry="1475" xml:id="zone_p_7-col_2-p.118"/>
+            <!-- Paragrafo 8 colonna 2 pag 118 -->
+            <zone ulx="1878" uly="1498" lrx="3164" lry="2082" xml:id="zone_p_8-col_2-p.118"/>
+            <!-- Paragrafo 9 colonna 2 pag 118 -->
+            <zone ulx="1889" uly="2092" lrx="3163" lry="2174" xml:id="zone_p_9-col_2-p.118"/>
+            <!-- Paragrafo 10 colonna 2 pag 118 -->
+            <zone ulx="1866" uly="2178" lrx="3153" lry="2608" xml:id="zone_p_10-col_2-p.118"/>
+            <!-- Paragrafo 11 colonna 2 pag 118 -->
+            <zone ulx="1858" uly="2623" lrx="3147" lry="3593" xml:id="zone_p_11-col_2-p.118"/>
+            <!-- Paragrafo 12 colonna 2 pag 118 -->
+            <zone ulx="1856" uly="3613" lrx="3139" lry="4116" xml:id="zone_p_12-col_2-p.118"/>
+            <!-- Paragrafo 13 colonna 2 pag 118 -->
+            <zone ulx="1849" uly="4131" lrx="3131" lry="4642" xml:id="zone_p_13-col_2-p.118"/>
+         </surface>
+
+         <surface>
+            <graphic url='Farfalla_1877_3_11_119.tif' width='3350.4px' height='4952.4px' />
+            <!-- Colonna 1 pag 119 -->
+            <zone ulx="231" uly="623" lrx="1622" lry="4595" xml:id="zone_col_1-p.119"/>
+            <!-- Paragrafo 13 colonna 1 pag 119 -->
+            <zone ulx="217" uly="610" lrx="1503" lry="854" xml:id="zone_p_13-col_1-p.119"/>
+            <!-- Paragrafo 14 colonna 1 pag 119 -->
+            <zone ulx="235" uly="841" lrx="1513" lry="1230" xml:id="zone_p_14-col_1-p.119"/>
+            <!-- Paragrafo 15 colonna 1 pag 119 -->
+            <zone ulx="246" uly="1208" lrx="1528" lry="1663" xml:id="zone_p_15-col_1-p.119"/>
+            <!-- Paragrafo 16 colonna 1 pag 119 -->
+            <zone ulx="269" uly="1651" lrx="1534" lry="2169" xml:id="zone_p_16-col_1-p.119"/>
+            <!-- Paragrafo 17 colonna 1 pag 119 -->
+            <zone ulx="263" uly="2157" lrx="1539" lry="2313" xml:id="zone_p_17-col_1-p.119"/>
+            <!-- Paragrafo 18 colonna 1 pag 119 -->
+            <zone ulx="270" uly="2302" lrx="1544" lry="2526" xml:id="zone_p_18-col_1-p.119"/>
+            <!-- Paragrafo 19 colonna 1 pag 119 -->
+            <zone ulx="282" uly="2524" lrx="1548" lry="2830" xml:id="zone_p_19-col_1-p.119"/>
+            <!-- Paragrafo 20 colonna 1 pag 119 -->
+            <zone ulx="280" uly="2814" lrx="1553" lry="3278" xml:id="zone_p_20-col_1-p.119"/>
+            <!-- Paragrafo 21 colonna 1 pag 119 -->
+            <zone ulx="295" uly="3274" lrx="1559" lry="3567" xml:id="zone_p_21-col_1-p.119"/>
+            <!-- Paragrafo 22 colonna 1 pag 119 -->
+            <zone ulx="303" uly="3562" lrx="1564" lry="3785" xml:id="zone_p_22-col_1-p.119"/>
+            <!-- Paragrafo 23 parte 1 colonna 1 pag 119 -->
+            <zone ulx="300" uly="3775" lrx="1563" lry="4002" xml:id="zone_p_23-n_1-col_1-p.119"/>
+            <!-- Citazione colonna 1 pag 119 -->
+            <zone ulx="547" uly="4000" lrx="1339" lry="4082" xml:id="zone_q-col_1-p.119"/>
+            <!-- Paragrafo 23 parte 2 colonna 1 pag 119 -->
+            <zone ulx="303" uly="4089" lrx="1588" lry="4589" xml:id="zone_p_23-n_2-col_1-p.119"/>
+
+            <!-- Colonna 2 pag 119 -->
+            <zone ulx="1638" uly="590" lrx="3043" lry="2501" xml:id="zone_col_2-p.119"/>
+            <!-- Paragrafo 24 colonna 2 pag 119 -->
+            <zone ulx="1652" uly="595" lrx="2960" lry="1309" xml:id="zone_p_24-col_2-p.119"/>
+            <!-- Paragrafo 25 colonna 2 pag 119 -->
+            <zone ulx="1669" uly="1319" lrx="2943" lry="1619" xml:id="zone_p_25-col_2-p.119"/>
+            <!-- Paragrafo 26 colonna 2 pag 119 -->
+            <zone ulx="1682" uly="1615" lrx="2952" lry="2126" xml:id="zone_p_26-col_2-p.119"/>
+            <!-- Paragrafo 27 colonna 2 pag 119 -->
+            <zone ulx="1688" uly="2112" lrx="2971" lry="2279" xml:id="zone_p_27-col_2-p.119"/>
+
+            <!-- Firma dell'autore -->
+            <zone ulx="2374" uly="2333" lrx="2830" lry="2411" xml:id="zone_sign-p.119"/>
+         </surface>
+      </facsimile>
+
+      <text>
+         <body>
+            <pb n="118" xml:id="Farfalla_1877_3_11_118" facs="Farfalla_1877_3_11_118.tif"/>
+            <cb n="1" xml:id="col_1-p.118" facs="#zone_col_1-p.118"/>
+
+            <div type="intestazione" facs="#zone_intestazione_p.118">
+               <head type="main"><lb/>P. Fanfani e C. Arlìa</head>
+               <metamark function="sectionDivider" rend="ondulata">-</metamark>
+               <head type="subtitle"><lb/><title ref="coverlessListWork.xml#ilLessicoDellaCorrottaItalianita">IL LESSICO DELLA CORROTTA ITALIANITÀ</title></head>
+               <metamark function="sectionDivider" rend="ondulata">-</metamark>
+               <head type="subtitle"><lb/><placeName type="real" ref="coverlessListPlace.xml#MI">Milano</placeName>. <orgName type="publisher" ref="coverlessListOrganization.xml#paoloCarrara">PAOLO CARRARA</orgName>. <date when="1877">1877</date>. <choice><abbr>L<am>.</am></abbr><expan resp="#DG">L<ex>ire</ex></expan></choice> 5.</head>
+               <metamark function="sectionDivider" rend="ondulata">-</metamark>
+
+            </div>
+
+            <div type="text">
+               <p rend="first-line-indented" xml:id="art2_p_1" facs="#zone_p_1-col_1-p.118"><lb/>Parolai, linguaiuoli, puristi, vocabolaristi, cruscan<lb break="no"/>ti... E se vuolsi una rima, una rima che non faccia 
+                  <lb/>una grinza, eccola: — <term type="stile" subtype="lessico">Pedanti</term>!</p>
+
+               <cb n="2" xml:id="col_2-p.118" facs="#zone_col_2-p.118"/>
+
+               <p rend="first-line-indented" xml:id="art2_p_2" facs="#zone_p_2-col_2-p.118"><lb/>Chi dice questo?</p>
+               <p rend="first-line-indented" xml:id="art2_p_3" facs="#zone_p_3-col_2-p.118"><lb/><rs type="person" subtype="real" ref="coverlessListPerson.xml#ilBibliofilo">Io</rs>.</p>
+               <p rend="first-line-indented" xml:id="art2_p_4" facs="#zone_p_4-col_2-p.118"><lb/>Chi lo pensa?</p>
+               <p rend="first-line-indented" xml:id="art2_p_5" facs="#zone_p_5-col_2-p.118"><lb/>Tutt' <placeName type="real" ref="coverlessListPlace.xml#IT">Italia</placeName></p>
+               <p rend="first-line-indented" xml:id="art2_p_6" facs="#zone_p_6-col_2-p.118"><lb/>O perchè?</p>
+
+               <p rend="first-line-indented" xml:id="art2_p_7" facs="#zone_p_7-col_2-p.118"><lb/>Perchè tutto quello che pute di <persName type="real" ref="coverlessListPerson.xml#adolfoBartoli">Bartoli</persName> o di <persName type="real" ref="coverlessListPerson.xml#antonioCesari">Ce<lb break="no"/>sari</persName>, di <persName type="real" ref="coverlessListPerson.xml#annibaleCaro">Caro</persName> o di <persName type="real" ref="coverlessListPerson.xml#lodovicoCastelvetro">Castelvetro</persName>, di <persName type="real" ref="coverlessListPerson.xml#benedettoVarchi">Varchi</persName> o di <persName type="real" ref="coverlessListPerson.xml#salvatoreCorticelli">Corti<lb break="no"/>celli</persName>, di <persName type="real" ref="coverlessListPerson.xml#prosperoViani">Viani</persName> o di <persName type="real" ref="coverlessListPerson.xml#benedettoVarchi">Varchi</persName> di <persName type="real" ref="coverlessListPerson.xml#salvatoreCorticelli">Corticelli</persName> o di <persName type="real" ref="coverlessListPerson.xml#giuseppeValeriani">Valeriani</persName>, di 
+                  <lb/><persName type="real" ref="coverlessListPerson.xml#alfonsoCerquetti">Cerquetti</persName> o di <persName type="real" ref="coverlessListPerson.xml#antonioDeNino">De-Nino</persName>, che volete? oramai non ci 
+                  <lb/>son più nari italiane che lo possan soffrire, per quanto 
+                  <lb/>le si vogliano suppor foderate, corazzate, tasate e 
+                  <lb/>magari otturate <foreign xml:lang="la" rend="italic">secundum Hermetem!</foreign></p>
+
+               <p rend="first-line-indented" xml:id="art2_p_8" facs="#zone_p_8-col_2-p.118"><lb/>No, non v'ha esempio, nel mondo, di un popolo 
+                  <lb/>come il nostro, il quale della propria lingua sia riu<lb break="no"/>scito a fare una specie d'orto concluso, di terra di 
+                  <lb/><placeName type="real" ref="coverlessListPlace.xml#Canaan">Canaan</placeName>, di <rs type="place" subtype="real" ref="coverlessListPlace.xml#Antartide"></rs>regione polare, di <placeName type="real" ref="coverlessListPlace.xml#AustraliaCentrale">Australia centrale</placeName>, quanto 
+                  <lb/>insomma vi potete immaginare di più fantasticamente 
+                  <lb/>ripulsivo ed uggioso, di più insopportabilmente runico, 
+                  <lb/>babelico e geroglifico, di più grottescamente contrad<lb break="no"/>ditorio e contraddetto.</p>
+
+               <p rend="first-line-indented" xml:id="art2_p_9" facs="#zone_p_9-col_2-p.118"><lb/>E ancora... <foreign xml:lang="la" rend="italic">Habemus pontificem</foreign>: — la <orgName type="academy" ref="coverlessListOrganization.xml#accademiaDellaCrusca">Crusca</orgName>!</p>
+               <p rend="first-line-indented" xml:id="art2_p_10" facs="#zone_p_10-col_2-p.118"><lb/>O <foreign xml:lang="la">Domine</foreign>, che cosa dunque ti abbiamo fatto, che 
+                  <lb/>ci hai condannati a scrivere ed a parlare jeri come 
+                  <lb/>volea <persName type="real" ref="coverlessListPerson.xml#cieloDAlcamo">Ciullo d'Alcamo</persName>, oggi come vuol <persName type="real" ref="coverlessListPerson.xml#guittoneDArezzo">fra Guittone</persName>, 
+                  <lb/>domani come vorrà il deputato <persName type="real" ref="coverlessListPerson.xml#ferdinandoPetruccelliDellaGattina">Petruccelli</persName>, e posdo<lb break="no"/>mani come vorrà il senatore <persName type="real" ref="coverlessListPerson.xml#giovanniSiottoPintor">Siotto-Pintor</persName> — egre<lb break="no"/>gio uomo, che scrive <term type="stile" subtype="lessico" rend="italic">comuncocchio</term> per <foreign xml:lang="la" rend="italic">omnibus</foreign>?....</p>
+
+               <p rend="first-line-indented" xml:id="art2_p_11" facs="#zone_p_11-col_2-p.118"><lb/>Che dizionario aprire? Che grammatica scarta<lb break="no"/>bellare, gran Dio? La teorica de' verbi — quella buo<lb break="no"/>na, quella autentica — sarà la teorica del <persName type="real" ref="coverlessListPerson.xml#marcoMastrofini">Mastrofini</persName> 
+                  <lb/>o quella di <persName type="real" ref="coverlessListPerson.xml#luigiAmedeoBianchi">Luigi Amedeo</persName>? L'<hi rend="italic">j</hi> è poi davvero una 
+                  <lb/>consonante, come giurò il <persName type="real" ref="coverlessListPerson.xml#giovanniGherardini">Gherardini</persName> pria del <persName type="real" ref="coverlessListPerson.xml#pietroFanfani">Fan<lb break="no"/>fani</persName>, o non è che una lettera esotica, un intruso qua<lb break="no"/>lunque, come il <hi rend="italic">w</hi> ed il <hi rend="italic">k</hi>? Non è permesso che a <persName type="real" ref="coverlessListPerson.xml#danteAlighieri">Dante</persName> 
+                  <lb/>di parlare <term type="stile" subtype="lessico" rend="italic">francioso</term>? È proprio toscano il monopo<lb break="no"/>lio de' solecismi? Dobbiamo pronunziare <term type="stile" subtype="lingua" rend="italic">havallo</term> col<lb break="no"/>l'asma, o <term type="stile" subtype="lingua" rend="italic">parterrè</term> senza l'e muta? L'<hi rend="italic">x</hi> bisogna dav<lb break="no"/>vero chiamarla <term type="stile" subtype="lingua" rend="italic">iccase</term>? <persName type="real" ref="coverlessListPerson.xml#giuseppeGiusti">Giuseppe Giusti</persName>, che dimanda: 
+                  <lb/><q rend="italic">Cos'era <persName type="real" ref="coverlessListPerson.xml#gianDomenicoRomagnosi">Romagnosi</persName>?</q> si lascia o non si lascia scap<lb break="no"/>pare due spropositi in tre parole?</p>
+
+               <p rend="first-line-indented" xml:id="art2_p_12" facs="#zone_p_12-col_2-p.118"><lb/>O signor <persName type="real" ref="coverlessListPerson.xml#pietroFanfani">Fanfani</persName> mio caro, che la vuol proprio 
+                  <lb/>sapere una coserellina? A parte le interrogazioni 
+                  <lb/>che ho scaraventate dianzi, il suo <title ref="coverlessListWork.xml#ilLessicoDellaCorrottaItalianita" rend="italic">Lessico</title> sa ella 
+                  <lb/>quale impressione mi fece? Questa: — che dei due 
+                  <lb/>compilatori l'uno, od entrambi, lo debbono avere <distinct type="dialetto">ab<lb break="no"/>borracciato</distinct>, altro che a <distinct type="dialetto">battiscarpa</distinct>, senza rileggerlo, 
+                  <lb/>addirittura...</p>
+
+               <p rend="first-line-indented" xml:id="art2_p_13" facs="#zone_p_13-col_2-p.118 #zone_p_13-col_1-p.119"><lb/>Non le vo' mettere in conto le <distinct type="gergo">papere</distinct> tipografiche, 
+                  <lb/>ma le giuro che le sono di molte. E non esagererei 
+                  <lb/>tanto cosi, vede, quando notassi che su cento cita<lb break="no"/>zioni di parole francesi (o <term type="stile" subtype="lessico" rend="italic">francesche</term>, faccia pure il 
+                  <lb/>suo comodo!) centodue sono storpiate per forma da 
+                  <lb/>far ridere i <term type="stile" subtype="lessico">gallinacci</term>, altro che i Galli... — L'<foreign xml:lang="fr" rend="italic">ensuite 
+                  <lb/>a demain</foreign>, l'<foreign xml:lang="fr">ecrassante</foreign>, <choice><abbr>v<am>.</am> g<am>.</am></abbr><expan resp="#DG">v<ex>erbi</ex> g<ex>ratia</ex></expan></choice>, non dirò che sieno là
+
+                  <pb n="119" xml:id="Farfalla_1877_3_11_119" facs="Farfalla_1877_3_11_119.tif"/>
+                  <cb n="1" xml:id="col_1-p.119" facs="#zone_col_1-p.119"/>
+
+                  <lb/>per renderne imperitura testimonianza, chè il <choice><abbr>sig<am>.</am></abbr><expan resp="#DG">sig<ex>nor</ex></expan></choice> 
+                  <lb/><persName type="real" ref="coverlessListPerson.xml#pietroFanfani">Fanfani</persName> sarebbe lesto a scagliare addosso al mio gal<lb break="no"/>licismo la scomunica... <hi rend="italic">co' ceri gialli</hi>: e dico poco!...</p>
+
+               <p rend="first-line-indented" xml:id="art2_p_14" facs="#zone_p_14-col_1-p.119"><lb/>Dirò, piuttosto, che le <foreign xml:lang="fr" rend="italic">coquilles</foreign> non fan mostra 
+                  <lb/>meno bella nel testo italiano ed oltre alle <foreign xml:lang="fr" rend="italic">coquilles</foreign> 
+                  <lb/>materiali — ciò ch'è più grave — parecchie mi 
+                  <lb/>toccò di pescarne in codesto <title ref="coverlessListWork.xml#ilLessicoDellaCorrottaItalianita">Lessico</title>, le quali mi pa<lb break="no"/>jono bell'e bene... <hi rend="italic">spirituali.</hi></p>
+
+               <p rend="first-line-indented" xml:id="art2_p_15" facs="#zone_p_15-col_1-p.119"><lb/><term type="stile" subtype="lessico" rend="italic">Parimenti</term> per parimente, <term type="stile" subtype="lessico" rend="italic">sì</term> o <term type="stile" subtype="lessico" rend="italic">tanto</term> in relazione 
+                  <lb/>al <term type="stile" subtype="lessico" rend="italic">che</term> anzichè al <term type="stile" subtype="lessico" rend="italic">come</term>, sono errori; e sapevamcelo. 
+                  <lb/>O perchè la vi casca sempre, lei <choice><abbr>sig<am>.</am></abbr><expan resp="#DG">sig<ex>nor</ex></expan></choice> <persName type="real" ref="coverlessListPerson.xml#pietroFanfani">Fanfani</persName>, che pre<lb break="no"/>dica pure sì bene? — Che più? Perfino sul frontispizio 
+                  <lb/>del suo <title ref="coverlessListWork.xml#ilLessicoDellaCorrottaItalianita">Lessico</title> veggo lo scomunicato <term type="stile" subtype="lessico" rend="italic">per</term>, che se<lb break="no"/>condo lei è il <foreign xml:lang="fr" rend="italic">par</foreign> de' Francesi!</p>
+
+               <p rend="first-line-indented" xml:id="art2_p_16" facs="#zone_p_16-col_1-p.119"><lb/>La sua proposta del <term type="stile" subtype="lessico" rend="italic">quietanzare</term>, oltre che viola 
+                  <lb/>apertamente le leggi della etimologia, non pare a 
+                  <lb/>lei, <name type="epithet" subtype="real" ref="coverlessListPerson.xml#pietroFanfani">cavaliere garbatissimo</name>, una contraddizione pal<lb break="no"/>mare alla famosa teorica del <hi rend="italic">Dittongo mobile</hi>, la qua<lb break="no"/>le — a voler esser giusti — non è poi altro che la 
+                  <lb/>teorica esposta negli <title ref="coverlessListWork.xml#avvertimentiLessigrafici" rend="italic">Avvertimenti lessigrafici</title> dal 
+                  <lb/>benerito <persName type="real" ref="coverlessListPerson.xml#giovanniGherardini">Gherardini</persName>?</p>
+
+               <p rend="first-line-indented" xml:id="art2_p_17" facs="#zone_p_17-col_1-p.119"><lb/>Il suo tema <term type="stile" subtype="lessico" rend="italic">Sapere</term> — la lo riscontri, veh! non 
+                  <lb/>ha proprio nè senso, nè rima, nè coda.</p>
+
+               <p rend="first-line-indented" xml:id="art2_p_18" facs="#zone_p_18-col_1-p.119"><lb/>Al tema <term type="stile" subtype="lessico" rend="italic">Stato</term>, uno scolaretto potrà dire del les<lb break="no"/>sicografo: — <q>Bastava un <term type="stile" subtype="lessico" rend="italic">anche</term> solo, ed un <term type="stile" subtype="lessico" rend="italic">le</term> sarebbe 
+                  <lb/><term type="stile" subtype="lessico" rend="italic">stato</term> di molto meglio!</q></p>
+
+               <p rend="first-line-indented" xml:id="art2_p_19" facs="#zone_p_19-col_1-p.119"><lb/>Ella mi rimanda a <term type="stile" subtype="lessico" rend="italic">Brano</term>, e di catti s'io trovo 
+                  <lb/><term type="stile" subtype="lessico" rend="italic">Squarcio.</term> Ella mi rimanda a <term type="stile" subtype="lessico" rend="italic">Deplorare</term>, ma ahimè! 
+                  <lb/>non potrei che <term type="stile" subtype="lessico" rend="italic">deplorarne</term> l'assoluta mancanza nel 
+                  <lb/><title ref="coverlessListWork.xml#ilLessicoDellaCorrottaItalianita">Lessico</title>!</p>
+
+               <p rend="first-line-indented" xml:id="art2_p_20" facs="#zone_p_20-col_1-p.119"><lb/><term type="stile" subtype="lessico" rend="italic">Pescecane</term>, <term type="stile" subtype="lessico" rend="italic">pescespada</term>, son voci composte che si 
+                  <lb/>comprendono, perchè italiane: ma <term type="stile" subtype="lessico" rend="italic">stoccofisso</term>, cresi<lb break="no"/>mato da lei, è un ridicolo <term type="stile" subtype="lessico">germanismo</term>, in analogia 
+                  <lb/>al quale, ognuno di noi che sappia un po' di tede<lb break="no"/>sco, potrà benissimo usare <term type="stile" subtype="lessico" rend="italic">federmèssero</term> per <hi rend="italic">tempe<lb break="no"/>rino!</hi>...</p>
+
+               <p rend="first-line-indented" xml:id="art2_p_21" facs="#zone_p_21-col_1-p.119"><lb/><term type="stile" subtype="lessico" rend="italic">Semplicizzare!</term>... Ma e con quali orecchi prefe<lb break="no"/>rirlo allo schietto <term type="stile" subtype="lessico" rend="italic">semplificare</term>, formato ad immagine 
+                  <lb/>e somiglianza dell'<term type="stile" subtype="lessico" rend="italic">amplificare</term> — che secondo lei (<choice><abbr>V<am>.</am></abbr><expan>V<ex>edi</ex></expan></choice> 
+                  <lb/><hi rend="italic">Solidificare</hi>) dovrebb'essere <term type="stile" subtype="lessico" rend="italic">amplifare?</term>!...</p>
+
+               <p rend="first-line-indented" xml:id="art2_p_22" facs="#zone_p_22-col_1-p.119"><lb/>Temo che al tema <term type="stile" subtype="lessico" rend="italic">Stomatico</term> la <choice><abbr>S<am>.</am> V<am>.</am></abbr><expan resp="#DG">S<ex>ignoria</ex> V<ex>ostra</ex></expan></choice> abbia preso 
+                  <lb/>una cantonata. Il signor <persName type="real" ref="coverlessListPerson.xml#marcantonioParenti">Parenti</persName> è forte nel greco: 
+                  <lb/>e altro è <foreign xml:lang="grc" rend="italic">stoma</foreign>, <foreign xml:lang="grc" rend="italic">atos</foreign>, altro <foreign xml:lang="la" rend="italic">stomachus, i</foreign>.</p>
+
+               <p rend="first-line-indented" xml:id="art2_p_23" facs="#zone_p_23-n_1-col_1-p.119 #zone_p_23-n_2-col_1-p.119"><lb/>Il tema <term type="stile" subtype="lessico" rend="italic">Saltimanco</term> [e molti, anzi troppi altri] la<lb break="no"/>sciando stare che non dicono nulla, appajono fabbri<lb break="no"/>cati unicamente per versarvi
+
+                  <lb/><q rend="align-center" facs="#zone_q-col_1-p.119">«... <distinct rend="italic">del flatüoso èpate il fiele</distinct>»</q>
+
+                  <lb/>contro quel buon prete del <persName type="real" ref="coverlessListPerson.xml#giuseppeTigri">Tigri</persName>, che si sarà lasciati 
+                  <lb/>sfuggire tutti i <distinct>scerpellon</distinct> ch'ella vuole, ma... ei non si 
+                  <lb/>vive mica più ai tempi del <persName type="real" ref="coverlessListPerson.xml#lucardesi">Lucardesi</persName> o di <persName type="real" ref="coverlessListPerson.xml#appianoBuonafede">Appiano Bona<lb break="no"/>fede</persName> che diamine!... E s'ella sapesse, <choice><abbr>sig<am>.</am></abbr><expan resp="#DG">sig<ex>nor</ex></expan></choice> <persName type="real" ref="coverlessListPerson.xml#pietroFanfani">Fanfani</persName> quanto 
+                  <lb/>diè sui nervi al prossimo anche il biliosissimo <persName type="real" ref="coverlessListPerson.xml#niccoloTommaseo">Tom<lb break="no"/>masèo</persName> colle sue allusioni e colle sue tirate continue, 
+                  <lb/>che pigliano mezzo lessico da se sole!</p>
+
+               <cb n="2" xml:id="col_2-p.119" facs="#zone_col_2-p.119"/>
+
+               <p rend="first-line-indented" xml:id="art2_p_24" facs="#zone_p_24-col_2-p.119"><lb/>Al § III del tema <term type="stile" subtype="lessico" rend="italic">Si</term>, par ch'ella non faccia buon 
+                  <lb/>viso all'elegantissimo e popolarissimo <term type="stile" subtype="lessico" rend="italic">Noi si fa</term>, <term type="stile" subtype="lessico" rend="italic">noi ci 
+                  <lb/>si</term>, <choice><abbr>ecc<am>.</am></abbr><expan resp="#DG">ecc<ex>etera</ex></expan></choice> Bene: rilegga sulla particella <term type="stile" subtype="lessico" rend="italic">si</term> la magnifi<lb break="no"/>ca dissertazione del conte <persName type="real" ref="coverlessListPerson.xml#giovanniGalvani">Galvani</persName>, se non erro, nel<lb break="no"/>l'<orgName type="journal" ref="coverlessListOrganization.xml#ArchivioStoricoItaliano">Archivio storico italiano</orgName>; e quando l'avrà ponde<lb break="no"/>rata un pochino, la mi sappia dire se la locuzione 
+                  <lb/>di cui trattasi non sia proprio quel che dio fece per 
+                  <lb/>evitare agl'Italiani un monte di <term type="stile" subtype="lessico">francesismi</term> nella 
+                  <lb/>traduzione delle frasi comincianti coll'<foreign xml:lang="fr" rend="italic">On nous</foreign> o col<lb break="no"/>l'<foreign xml:lang="fr" rend="italic">On se</foreign>.....</p>
+
+               <p rend="first-line-indented" xml:id="art2_p_25" facs="#zone_p_25-col_2-p.119"><lb/><term type="stile" subtype="lessico" rend="italic">Serio, sentimentale</term>, all'indice! Ma allora come farà 
+                  <lb/><choice><abbr>S<am>.</am> V<am>.</am></abbr><expan resp="#DG">S<ex>ignoria</ex> V<ex>ostra</ex></expan></choice> a dire, per <choice><abbr>es<am>.</am></abbr><expan resp="#DG">es<ex>empio</ex></expan></choice>, che <persName type="real" ref="coverlessListPerson.xml#ugoFoscolo">Ugo Foscolo</persName> tradusse stu<lb break="no"/>pendamente il <title ref="coverlessListWork.xml#ViaggioSentimentale" rend="italic">Viaggio Sentimentale</title> di <persName type="real" ref="coverlessListPerson.xml#laurenceSterne">Sterne</persName>? Ah, 
+                  <lb/>vorrà essere un affar serio!</p>
+
+               <p rend="first-line-indented" xml:id="art2_p_26" facs="#zone_p_26-col_2-p.119"><lb/>Ed ora, <name type="epithet" subtype="real" ref="coverlessListPerson.xml#pietroFanfani">egregio cavalier mio</name>, le vorrei dare una... 
+                  <lb/>una... come ho a dire? <term type="stile" subtype="lessico" rend="italic">Una stretta di mano!</term> Ma 
+                  <lb/>neppur questo non è italianità <term type="stile" subtype="lessico" rend="italic">incorrotta</term>; ond'io che 
+                  <lb/>le mani non <term type="stile" subtype="lessico" rend="italic">bacio</term> mai a nessuno (come pare faces<lb break="no"/>sero que' buoni ma servilissimi nostri vecchi) mi 
+                  <lb/>starò pago a salutarla con affetto e con ossequio, 
+                  <lb/>ripetendole però, sul tono dell'<q rend="italic">Eppur si muove</q>:</p>
+
+               <p rend="first-line-indented" xml:id="art2_p_27" facs="#zone_p_27-col_2-p.119"><lb/>Da lei, con o senza il <choice><abbr>sig<am>.</am></abbr><expan resp="#DG">sig<ex>nor</ex></expan></choice> <persName type="real" ref="coverlessListPerson.xml#costantinoArlia">Arlia</persName>, un lessico simile 
+                  <lb/>poteva essere fatto di molto meglio!</p>
+
+            </div>
+            <div type="closer">
+               <signed facs="#zone_sign-p.119">
+                  <lb/><persName type="real" ref="coverlessListPerson.xml#ilBibliofilo" rend="bold">Il Bibliofilo</persName>
+               </signed>
+            </div>
+         </body>
+      </text>
+   </TEI>
+
+   <TEI xml:id="art3">
+      <teiHeader xml:lang="it">
+         <fileDesc>
+
+            <titleStmt>
+               <title>Bibliografia. Edizione digitale.</title>
+               <respStmt>
+                  <resp>Conversione TEI P5 a cura di</resp>
+                  <name ref="#DG">Daria Gabbrielli</name>
+               </respStmt>
+            </titleStmt>
+
+            <editionStmt>
+               <edition n="1">Digital edition - <date when="2026-08">Agosto 2026</date></edition>
+               <respStmt>
+                  <resp>Digital edition project coordinated by</resp>
+                  <name ref="#DS">Daria Spampinato</name>
+                  <name ref="#ADS">Antonio Di Silvestro</name>
+               </respStmt>
+               <respStmt>
+                  <resp>Encoding model by</resp>
+                  <name ref="#LM">Laura Mazzagufo</name>
+                  <name ref="#AMDG">Angelo Mario Del Grosso</name>
+                  <name ref="#DB">Denise Bruno</name>
+               </respStmt>
+               <funder>NextGenerationEU</funder>
+               <funder>Ministero dell'Università e della Ricerca</funder>
+               <funder>Italia Domani - Piano Nazionale di Ripresa e Resilienza</funder>
+               <funder ref="coverlessListOrganization.xml#CNR">CNR - Consiglio Nazionale delle Ricerche</funder>
+               <funder ref="coverlessListOrganization.xml#UniCT">Università di Catania</funder>
+            </editionStmt>
+
+            <publicationStmt>
+               <authority ref="coverlessListOrganization.xml#ISTC">CNR ISTC - Istituto di Scienze e Tecnologie della Cognizione del Consiglio Nazionale delle Ricerche</authority>
+               <authority ref="coverlessListOrganization.xml#UniCT">Università di Catania</authority>
+               <date when="2026">2026</date>
+               <availability status="free">
+                  <licence target="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</licence>
+               </availability>
+               <idno type="filename">Farfalla_1877_3_5_bibliografia.xml</idno>
+            </publicationStmt>
+
+            <sourceDesc>
+               <listBibl>
+                  <biblStruct>
+                     <analytic>
+                        <title level="a">Bibliografia</title>
+                        <author ref="coverlessListPerson.xml#nimpha">Nimpha</author>
+                     </analytic>
+                     <monogr>
+                        <title level="j" ref="#farfalla">La Farfalla</title>
+                        <imprint>
+                           <pubPlace ref="coverlessListPlace.xml#CA">Cagliari</pubPlace>
+                           <date when="1877">11 marzo 1877</date>
+                        </imprint>
+                        <biblScope unit="volume">3</biblScope>
+                        <biblScope unit="issue">5</biblScope>
+                        <biblScope unit="page">40-42</biblScope>
+                     </monogr>
+
+                     <relatedItem type="reviewOf">
+                        <biblStruct>
+                           <monogr>
+                              <title level="m" ref="coverlessListWork.xml#lAssommoir">L'Assommoir</title>
+                              <author ref="coverlessListPerson.xml#emileZola">Emile Zola</author>
+                              <imprint>
+                                 <pubPlace ref="coverlessListPlace.xml#Parigi">Parigi</pubPlace>
+                                 <publisher ref="coverlessListOrganization.xml#Charpentier">Charpentier &amp; Comp. editori</publisher>
+                                 <date when="1877">1877</date>
+                              </imprint>
+
+                           </monogr>
+                        </biblStruct>
+                     </relatedItem>
+                  </biblStruct>
+               </listBibl>
+            </sourceDesc>
+         </fileDesc>
+
+         <encodingDesc>
+            <projectDesc>
+               <p>Codifica realizzata per l'esame di Codifica di testi. Corso di laurea triennale in Informatica umanistica dell'Università di Pisa</p>
+            </projectDesc>
+            <editorialDecl>
+               <hyphenation>
+                  <p>Si è scelto di rimuovere i trattini di marcatura degli "a capo" in fine riga.</p>
+               </hyphenation>
+               <normalization>
+                  <p>Si è scelto di normalizzare gli spazi tra parola e punteggiatura.</p>
+                  <p>Si è scelto di mantenere la resa grafica del maiuscolo anche nel testo e di esplicitarne la semantica con l'uso del tag corrispondente.</p> 
+               </normalization>
+               <punctuation>
+                  <p>Tutta la punteggiatura nella fonte originale è stata mantenuta e rappresentata usando il carattere corrispondente.</p>
+               </punctuation>
+               <quotation>
+                  <p>Tutti i marcatori delle citazioni sono stati mantenuti e inglobati nel contenuto dell'elemento stesso.</p>
+                  <p>Si è scelto di usare sempre <tag>quote</tag> per marcare citazioni che l'autore del testo attribuisce a fonti esterne allo stesso; è stato usato <tag>q</tag> per le citazioni implicite.</p>
+               </quotation>
+               <p>Si è scelto di usare lo standard anno-mese-giorno per le date.</p>
+               <interpretation>
+                  <p>Si è scelto di creare una tassonomia in <tag>textClass</tag> con i principali temi del Verismo riconosciuti nei testi codificati. All'interno del testo, sono state marcate parole e frasi esemplificative di questi temi, ricondotte alle categorie corrispondenti attraverso l'uso del tag <tag>ref</tag>.</p>
+                  <p>Le abbreviazioni sono state sciolte e marcate con il tag <tag>choice</tag> e le due alternative, <tag>abbr</tag> ed <tag>expan</tag>.</p>
+               </interpretation>
+            </editorialDecl>
+         </encodingDesc>
+
+         <profileDesc>
+            <textClass>
+               <keywords>
+                  <term type="text" subtype="recensione_straniera">Recensione</term>
+               </keywords>
+               <keywords scheme="#themesTaxonomy">
+                  <term type="themes" ref="coverlessTassonomia.xml#vero_verita">Vero e Verità</term>
+               </keywords>
+            </textClass>
+            <creation>
+               <placeName ref="coverlessListPlace.xml#CA">Cagliari</placeName>
+               <date when="1877-03-11">11 marzo 1877</date>
+            </creation>
+            <langUsage>
+               <language ident="it">Italiano</language>
+               <language ident="it-x-800">Italiano di fine Ottocento</language>
+               <language ident="fr">Francese</language>
+            </langUsage>
+         </profileDesc>
+      </teiHeader>
+
+      <facsimile>
+         <surface xml:id="p.40">
+            <graphic url='Farfalla_3_5_40.tif' width='3413.4px' height='4995.4px' />
+            <!-- Seconda colonna pagina 40 -->
+            <zone ulx="1787" uly="3179" lrx="3137" lry="4606" xml:id="zone_col_2-p.40"/>
+            <!-- Intestazione pagina 40 -->
+            <zone ulx="1815" uly="3169" lrx="3087" lry="3541" xml:id="zone_intestazione_p.40"/>
+            <!-- Paragrafo 1 colonna 2 pag 40 -->
+            <zone ulx="1821" uly="3541" lrx="3084" lry="3705" xml:id="zone_p_1-col_2-p.40"/>
+            <!-- Paragrafo 2 colonna 2 pag 40 -->
+            <zone ulx="1822" uly="3691" lrx="3085" lry="3851" xml:id="zone_p_2-col_2-p.40"/>
+            <!-- Paragrafo 3 colonna 2 pag 40 -->
+            <zone ulx="1825" uly="3834" lrx="3085" lry="3990" xml:id="zone_p_3-col_2-p.40"/>
+            <!-- Paragrafo 4 colonna 2 pag 40 -->
+            <zone ulx="1828" uly="3979" lrx="3086" lry="4333" xml:id="zone_p_4-col_2-p.40"/>
+            <!-- Paragrafo 5 colonna 2 pag 40 -->
+            <zone ulx="1831" uly="4314" lrx="3085" lry="4578" xml:id="zone_p_5-col_2-p.40"/>
+         </surface>
+
+         <surface xml:id="p.42">
+            <graphic url='Farfalla_3_5_42.tif' width='3407.4px' height='4986.4px' />
+            <!-- Prima colonna pagina 42 -->
+            <zone ulx="331" uly="528" lrx="1704" lry="1205" xml:id="zone_col_1-p.42"/>
+            <!-- Section divider -->
+            <zone ulx="992" uly="541" lrx="1083" lry="602" xml:id="zone_sd"/>
+            <!-- Paragrafo 6 colonna 1 pag 42 -->
+            <zone ulx="383" uly="611" lrx="1674" lry="859" xml:id="zone_p_6-col_1-p.42"/>
+            <!-- Paragrafo 7 colonna 1 pag 42 -->
+            <zone ulx="389" uly="859" lrx="1671" lry="959" xml:id="zone_p_7-col_1-p.42"/>
+            <!-- Paragrafo 8 colonna 1 pag 42 -->
+            <zone ulx="405" uly="959" lrx="1671" lry="1107" xml:id="zone_p_8-col_1-p.42"/>
+            <!-- Firma dell'autore -->
+            <zone ulx="1242" uly="1110" lrx="1591" lry="1183" xml:id="zone_signed"/>
+         </surface>
+      </facsimile>
+
+      <text type="recensione">
+         <body>
+            <pb n="40" xml:id="Farfalla_1877_3_5_40" facs="Farfalla_1877_3_5_40.tif"/>
+            <cb n="2" xml:id="col_2-p.40" facs="#zone_col_2-p.40"/>
+
+            <div type="intestazione" facs="#zone_intestazione_p.40">
+               <head type="main"><lb/>Bibliografia</head>
+               <metamark function="sectionDivider" rend="ondulata">-</metamark>
+            </div>
+
+            <div type="text">
+
+               <!-- Entrata di "Bibliografia" numero 1 -->
+               <p rend="first-line-indented" xml:id="art3_p_0">
+                  <lb/><bibl>
+                     <author ref="coverlessListPerson.xml#emileZola">Emilio Zola</author>. — 
+                     <title ref="coverlessListWork.xml#lAssommoir">L' assommoir</title>. 
+                     <pubPlace ref="coverlessListPlace.xml#Parigi">Paris</pubPlace>.
+                     <publisher ref="coverlessListOrganization.xml#Charpentier">Charpentier &amp; Comp. editori</publisher>
+                     <choice><abbr>L<am>.</am></abbr><expan resp="#DG">L<ex>ire</ex></expan></choice> 3,50.
+                  </bibl>
+               </p>
+
+               <p rend="first-line-indented" xml:id="art3_p_1" facs="#zone_p_1-col_2-p.40"><lb/>Avete mai veduto un padrone-spazzacamino infe<lb break="no"/>rocire contro lo sgraziato piccino ch'egli ha comprato
+                  <lb/>e cui batte regolarmente ogni mattina ed ogni sera?</p>
+
+               <p rend="first-line-indented" xml:id="art3_p_2" facs="#zone_p_2-col_2-p.40"><lb/>Avete mai visto il lenone del lupanare il quale
+                  <lb/>schiaffeggia impunemente la miserabile che non ha
+                  <lb/>saputa guadagnare la sua giornata?</p>
+
+               <p rend="first-line-indented" xml:id="art3_p_3" facs="#zone_p_3-col_2-p.40"><lb/>Avete mai visto un figlio alzar la mano sulla sua
+                  <lb/>vecchia madre, vituperando i di lei bianchi capegli
+                  <lb/>colle più orrende contumelie...?</p>
+
+               <p rend="first-line-indented" xml:id="art3_p_4" facs="#zone_p_4-col_2-p.40"><lb/>Ebbene se avete veduto tutto questo; ebbene, allora
+                  <lb/>dei tre orrori diversi da voi provati fate un orror
+                  <lb/>solo: e questo orrore, in <term type="verbum" subtype="vero_verita">verità</term> io vi dico, non sarà
+                  <lb/>ancora la millesima parte dell'orrore provato da me
+                  <lb/>alla lettura del nuovo <term type="forma_letteraria" subtype="genere_letterario">romanzo</term> <title ref="coverlessListWork.xml#lAssommoir" rend="italic">L'assommoir</title>, testè
+                  <lb/>pubblicato da <persName type="real" ref="coverlessListPerson.xml#emileZola">Emilio Zola</persName>, il valentissimo caposcuola
+                  <lb/>del <term type="forma_letteraria" subtype="genere_letterario">genere</term> <term type="realista" subtype="studio_osservazione">realista</term>.</p>
+
+               <p rend="first-line-indented" xml:id="art3_p_5" facs="#zone_p_5-col_2-p.40"><lb/>Dieci volte ho gittato via il libro, perchè, qui, al
+                  <lb/>cuore, mi sentiva un vero dolor fisico: e dieci volte
+                  <lb/>l'ho ripreso, per quel medesimo senso di acre volontà
+                  <lb/>che spinge il ferito a tentare coll'unghia l'epidermide
+                  <lb/>d'una piaga non peranco cicatrizzata...</p>
+
+               <pb n="42" xml:id="Farfalla_1877_3_5_42" facs="Farfalla_1877_3_5_42.tif"/>
+               <cb n="1" xml:id="col_1-p.42" facs="#zone_col_1-p.42"/>
+
+               <!-- Entrata di "Bibliografia" numero 2 -->
+
+               <p rend="first-line-indented" xml:id="art3_p_6" facs="#zone_p_6-col_1-p.42"><lb/>Quanto a <term type="forma_letteraria" subtype="autorialita_narrativita">forma</term> l'<title ref="coverlessListWork.xml#lAssommoir" rend="italic">Assommoir</title> è uno dei libri meglio
+                  <lb/>riusciti. <title ref="coverlessListWork.xml#laCuree" rend="italic">La Curée</title>, <title ref="coverlessListWork.xml#ventredeparis" rend="italic">Ventre de Paris</title>, <title ref="coverlessListWork.xml#rougonmacquart" rend="italic">i Rougon-Mac<lb break="no"/>quart</title> non hanno neppure la metà del movimento
+                  <lb/>dello slancio che vivifica questa primizia che ci man<lb break="no"/>da la letteratura francese...</p>
+
+               <p rend="first-line-indented" xml:id="art3_p_7" facs="#zone_p_7-col_1-p.42"><lb/>Oggi l'<title ref="coverlessListWork.xml#assommoir" rend="italic">Assommoir</title> è da alcuno portato ai sette<lb break="no"/>cieli: da altri adimato agli abissi.</p>
+
+               <p rend="first-line-indented" xml:id="art3_p_8" facs="#zone_p_8-col_1-p.42"><lb/>L' avvenire sarà più categorico e deciso. Esso dirà
+                  <lb/>che l'<title ref="coverlessListWork.xml#lAssommoir" rend="italic">Assommoir</title> era ai giorni nostri un libro ne<lb break="no"/>cessario.</p>
+
+               <div type="closer">
+                  <signed facs="#zone_signed">
+                     <lb/><persName ref="coverlessListPerson.xml#nimpha" rend="bold">Nimpha</persName>.
+                  </signed>
+               </div>
+            </div>
+         </body>
+      </text>
+   </TEI>
+
+</teiCorpus>
