@@ -10,4 +10,4 @@
 • style.css e script.js: per la grafica e l'interattività della pagina. In particolare, style.css è stato in parte preso dalla pagina web di CoverLess (https://coverless.cnr.it/)
 
 # Importante
-Per la trasformazione è stato utilizzato il seguente comando per risolvere l'errore di superamento del limite predefinito di espansioni delle entità XML/TEI: java "-Djdk.xml.entityExpansionLimit=100000" -jar Saxon-HE-12.x.jar -s:corpus.xml -xsl:style.xsl -o:output.html (modificare il comando con la propria versione di Saxon)
+Per la trasformazione utilizzare il seguente comando per risolvere l'errore di superamento del limite predefinito di espansioni delle entità XML/TEI: java "-Djdk.xml.entityExpansionLimit=100000" -jar Saxon-HE-12.x.jar -s:corpus.xml -xsl:style.xsl -o:output.html (modificare il comando con la propria versione di Saxon)
